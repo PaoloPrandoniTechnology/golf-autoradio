@@ -148,7 +148,9 @@ Il codice in comune (`comune/`: canale cifrato, plancia, strumenti) si trova in 
 
 ## Licenza e crediti
 
-© 2026 Paolo Prandoni. Tutti i diritti riservati: per ora il codice non ha una licenza libera. Si può leggere e studiare; per altri usi apri una *issue*.
+© 2026 Paolo Prandoni, [licenza MIT](LICENSE): puoi usarlo, modificarlo e ridistribuirlo, anche per lavoro, lasciando la nota di copyright. È fornito così com'è, senza garanzie.
+
+Le parti di altri restano con la loro licenza:
 
 - Carattere [Inter](https://github.com/rsms/inter), licenza SIL OFL 1.1 ([testo](LICENZA-INTER.txt)).
 - Mappe: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
